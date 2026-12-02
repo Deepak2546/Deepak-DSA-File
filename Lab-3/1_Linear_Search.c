@@ -1,5 +1,5 @@
 // Read n integers and a key. Print the index of the key, or "Not found".
-// INPUT 5 / 12 5 8 23 15 / key 23 OUTPUT Found at index 3
+// INPUT 5 / 12 5 8 23 15 / key 23 OUTPUT Found at index 3.
 
 #include<stdio.h>
 void finder(int arr[],int key){
