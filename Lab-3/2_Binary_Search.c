@@ -1,5 +1,5 @@
 // Read a sorted array of n integers and a key. Print the index, or "Not found".
-// INPUT 7 / 5 8 12 15 23 34 41 / key 34 OUTPUT Found at index 5   .
+// INPUT 7 / 5 8 12 15 23 34 41 / key 34 OUTPUT Found at index 5
 #include<stdio.h>
 
 void binary_Sort(int arr[],int size,int key){
